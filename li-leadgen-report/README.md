@@ -34,87 +34,564 @@ Scope: the 6 active campaigns with LEAD_GENERATION objective and spend this mont
 
 ### PMO · 22 creatives · $32,647 spend · 587 opens · 8 leads
 
-| | Creative | Spend | CTR | Form opens | $/open | Leads | Qualified |
-|---|---|---|---|---|---|---|---|
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/63233f2679.jpg) | 🟢 **leadgen_pmo_P1_pace_gif** · GIF · GB+US · *Deliver every project at the new pace of business.* | $5,757 | 0.62% | 84 | $69 | 2 | 4 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/dc746290da.jpg) | 🟢 **leadgen_pmo_D6_quietly_carrying_static** · Static · GB+US · *One person is quietly carrying the team.* | $3,858 | 0.63% | 113 | $34 | 2 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/c07f58cfa5.jpg) | 🟢 **leadgen_pmo_P1_pace_static** · Static · GB+US · *Deliver every project at the new pace of business.* | $2,827 | 0.48% | 41 | $69 | 1 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/3c5c307216.jpg) | 🟢 **leadgen_pmo_P2_admin_static** · Static · GB+US · *Less project admin. More project delivery.* | $2,392 | 0.58% | 33 | $72 | 1 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/cb93e3f5b5.jpg) | 🟢 **leadgen_pmo_O4_ask_portfolio_static** · Static · GB+US · *Ask the portfolio* | $2,312 | 0.37% | 18 | $128 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/fa403a9cf6.jpg) | 🟢 **leadgen_pmo_D5_friday_back_static** · Static · GB+US · *Take your Friday back.* | $2,207 | 0.61% | 33 | $67 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/a927757b71.jpg) | 🟢 **leadgen_pmo_P3_goal_gif** · GIF · GB+US · *Tie every project to a business goal.* | $2,144 | 0.58% | 35 | $61 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/23266e5cb8.jpg) | 🟢 **leadgen_pmo_quote_william_strategic_role_expert** · Static · GB+US · *Deliver every project at the new pace of business.* | $1,862 | 0.52% | 59 | $32 | 1 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/853d919cf4.jpg) | 🟢 **leadgen_pmo_quote_william_job_description_expert** · Static · GB+US · *Deliver every project at the new pace of business.* | $1,534 | 0.54% | 31 | $49 | 1 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/1d2c6b08e3.jpg) | 🟢 **leadgen_pmo_O5_projects_strategy_static** · Static · GB+US · *Projects linked to strategy* | $1,065 | 0.49% | 12 | $89 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/264f894171.jpg) | 🟢 **leadgen_pmo_quote_william_executional_partner_demo** · Static · GB+US · *Deliver every project at the new pace of business.* | $1,025 | 0.76% | 22 | $47 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/6142ba81f5.jpg) | 🟢 **leadgen_pmo_quote_william_job_description_demo** · Static · GB+US · *Deliver every project at the new pace of business.* | $1,018 | 0.72% | 24 | $42 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/2af3cb81fe.jpg) | 🟢 **leadgen_pmo_P2_admin_gif** · GIF · GB+US · *Less project admin. More project delivery.* | $920 | 0.44% | 11 | $84 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/4e5bed84ce.jpg) | 🟢 **leadgen_pmo_quote_william_strategic_role_demo** · Static · GB+US · *Deliver every project at the new pace of business.* | $639 | 0.76% | 16 | $40 | 0 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/bf7b48f4f4.jpg) | 🟢 **leadgen_pmo_P3_goal_static** · Static · GB+US · *Tie every project to a business goal.* | $630 | 0.44% | 9 | $70 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/c8f1f64471.jpg) | 🟢 **leadgen_pmo_quote_william_executional_partner_expert** · Static · GB+US · *Deliver every project at the new pace of business.* | $518 | 0.38% | 6 | $86 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/d0489325f7.jpg) | 🟢 **leadgen_pmo_quote_shirley_visibility_expert** · Static · GB+US · *Deliver every project at the new pace of business.* | $503 | 0.69% | 12 | $42 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/430b6eb7f1.jpg) | 🟢 **leadgen_pmo_chasing_demo_static** · Static · GB+US · *Let AI chase the status updates.* | $367 | 0.71% | 10 | $37 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/c1ce0344c6.jpg) | 🟢 **leadgen_pmo_quote_shirley_visibility_demo** · Static · GB+US · *Deliver every project at the new pace of business.* | $319 | 0.51% | 5 | $64 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/fef58a1702.jpg) | 🟢 **leadgen_pmo_risk_expert_static** · Static · GB+US · *See project risk weeks earlier.* | $299 | 0.43% | 6 | $50 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/b5c3f1eb7e.jpg) | 🟢 **leadgen_pmo_chasing_expert_static** · Static · GB+US · *Let AI chase the status updates.* | $252 | 0.52% | 5 | $50 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/ac5e56174f.jpg) | 🟢 **leadgen_pmo_risk_demo_static** · Static · GB+US · *See project risk weeks earlier.* | $200 | 0.25% | 2 | $100 | 0 | 0 |
+**1. 🟢 leadgen_pmo_P1_pace_gif** · GIF · GB+US
+
+![leadgen_pmo_P1_pace_gif](https://nymeria-ai.github.io/li-leadgen-report/img/63233f2679.jpg)
+
+Spend **$5,757** · CTR 0.62% · Form opens **84** · $/open $69 · Leads **2** · Qualified 4  
+*Deliver every project at the new pace of business.*
+
+---
+**2. 🟢 leadgen_pmo_D6_quietly_carrying_static** · Static · GB+US
+
+![leadgen_pmo_D6_quietly_carrying_static](https://nymeria-ai.github.io/li-leadgen-report/img/dc746290da.jpg)
+
+Spend **$3,858** · CTR 0.63% · Form opens **113** · $/open $34 · Leads **2** · Qualified 2  
+*One person is quietly carrying the team.*
+
+---
+**3. 🟢 leadgen_pmo_P1_pace_static** · Static · GB+US
+
+![leadgen_pmo_P1_pace_static](https://nymeria-ai.github.io/li-leadgen-report/img/c07f58cfa5.jpg)
+
+Spend **$2,827** · CTR 0.48% · Form opens **41** · $/open $69 · Leads **1** · Qualified 2  
+*Deliver every project at the new pace of business.*
+
+---
+**4. 🟢 leadgen_pmo_P2_admin_static** · Static · GB+US
+
+![leadgen_pmo_P2_admin_static](https://nymeria-ai.github.io/li-leadgen-report/img/3c5c307216.jpg)
+
+Spend **$2,392** · CTR 0.58% · Form opens **33** · $/open $72 · Leads **1** · Qualified 0  
+*Less project admin. More project delivery.*
+
+---
+**5. 🟢 leadgen_pmo_O4_ask_portfolio_static** · Static · GB+US
+
+![leadgen_pmo_O4_ask_portfolio_static](https://nymeria-ai.github.io/li-leadgen-report/img/cb93e3f5b5.jpg)
+
+Spend **$2,312** · CTR 0.37% · Form opens **18** · $/open $128 · Leads **0** · Qualified 0  
+*Ask the portfolio*
+
+---
+**6. 🟢 leadgen_pmo_D5_friday_back_static** · Static · GB+US
+
+![leadgen_pmo_D5_friday_back_static](https://nymeria-ai.github.io/li-leadgen-report/img/fa403a9cf6.jpg)
+
+Spend **$2,207** · CTR 0.61% · Form opens **33** · $/open $67 · Leads **0** · Qualified 0  
+*Take your Friday back.*
+
+---
+**7. 🟢 leadgen_pmo_P3_goal_gif** · GIF · GB+US
+
+![leadgen_pmo_P3_goal_gif](https://nymeria-ai.github.io/li-leadgen-report/img/a927757b71.jpg)
+
+Spend **$2,144** · CTR 0.58% · Form opens **35** · $/open $61 · Leads **0** · Qualified 0  
+*Tie every project to a business goal.*
+
+---
+**8. 🟢 leadgen_pmo_quote_william_strategic_role_expert** · Static · GB+US
+
+![leadgen_pmo_quote_william_strategic_role_expert](https://nymeria-ai.github.io/li-leadgen-report/img/23266e5cb8.jpg)
+
+Spend **$1,862** · CTR 0.52% · Form opens **59** · $/open $32 · Leads **1** · Qualified 2  
+*Deliver every project at the new pace of business.*
+
+---
+**9. 🟢 leadgen_pmo_quote_william_job_description_expert** · Static · GB+US
+
+![leadgen_pmo_quote_william_job_description_expert](https://nymeria-ai.github.io/li-leadgen-report/img/853d919cf4.jpg)
+
+Spend **$1,534** · CTR 0.54% · Form opens **31** · $/open $49 · Leads **1** · Qualified 1  
+*Deliver every project at the new pace of business.*
+
+---
+**10. 🟢 leadgen_pmo_O5_projects_strategy_static** · Static · GB+US
+
+![leadgen_pmo_O5_projects_strategy_static](https://nymeria-ai.github.io/li-leadgen-report/img/1d2c6b08e3.jpg)
+
+Spend **$1,065** · CTR 0.49% · Form opens **12** · $/open $89 · Leads **0** · Qualified 1  
+*Projects linked to strategy*
+
+---
+**11. 🟢 leadgen_pmo_quote_william_executional_partner_demo** · Static · GB+US
+
+![leadgen_pmo_quote_william_executional_partner_demo](https://nymeria-ai.github.io/li-leadgen-report/img/264f894171.jpg)
+
+Spend **$1,025** · CTR 0.76% · Form opens **22** · $/open $47 · Leads **0** · Qualified 0  
+*Deliver every project at the new pace of business.*
+
+---
+**12. 🟢 leadgen_pmo_quote_william_job_description_demo** · Static · GB+US
+
+![leadgen_pmo_quote_william_job_description_demo](https://nymeria-ai.github.io/li-leadgen-report/img/6142ba81f5.jpg)
+
+Spend **$1,018** · CTR 0.72% · Form opens **24** · $/open $42 · Leads **0** · Qualified 0  
+*Deliver every project at the new pace of business.*
+
+---
+**13. 🟢 leadgen_pmo_P2_admin_gif** · GIF · GB+US
+
+![leadgen_pmo_P2_admin_gif](https://nymeria-ai.github.io/li-leadgen-report/img/2af3cb81fe.jpg)
+
+Spend **$920** · CTR 0.44% · Form opens **11** · $/open $84 · Leads **0** · Qualified 0  
+*Less project admin. More project delivery.*
+
+---
+**14. 🟢 leadgen_pmo_quote_william_strategic_role_demo** · Static · GB+US
+
+![leadgen_pmo_quote_william_strategic_role_demo](https://nymeria-ai.github.io/li-leadgen-report/img/4e5bed84ce.jpg)
+
+Spend **$639** · CTR 0.76% · Form opens **16** · $/open $40 · Leads **0** · Qualified 2  
+*Deliver every project at the new pace of business.*
+
+---
+**15. 🟢 leadgen_pmo_P3_goal_static** · Static · GB+US
+
+![leadgen_pmo_P3_goal_static](https://nymeria-ai.github.io/li-leadgen-report/img/bf7b48f4f4.jpg)
+
+Spend **$630** · CTR 0.44% · Form opens **9** · $/open $70 · Leads **0** · Qualified 0  
+*Tie every project to a business goal.*
+
+---
+**16. 🟢 leadgen_pmo_quote_william_executional_partner_expert** · Static · GB+US
+
+![leadgen_pmo_quote_william_executional_partner_expert](https://nymeria-ai.github.io/li-leadgen-report/img/c8f1f64471.jpg)
+
+Spend **$518** · CTR 0.38% · Form opens **6** · $/open $86 · Leads **0** · Qualified 0  
+*Deliver every project at the new pace of business.*
+
+---
+**17. 🟢 leadgen_pmo_quote_shirley_visibility_expert** · Static · GB+US
+
+![leadgen_pmo_quote_shirley_visibility_expert](https://nymeria-ai.github.io/li-leadgen-report/img/d0489325f7.jpg)
+
+Spend **$503** · CTR 0.69% · Form opens **12** · $/open $42 · Leads **0** · Qualified 1  
+*Deliver every project at the new pace of business.*
+
+---
+**18. 🟢 leadgen_pmo_chasing_demo_static** · Static · GB+US
+
+![leadgen_pmo_chasing_demo_static](https://nymeria-ai.github.io/li-leadgen-report/img/430b6eb7f1.jpg)
+
+Spend **$367** · CTR 0.71% · Form opens **10** · $/open $37 · Leads **0** · Qualified 0  
+*Let AI chase the status updates.*
+
+---
+**19. 🟢 leadgen_pmo_quote_shirley_visibility_demo** · Static · GB+US
+
+![leadgen_pmo_quote_shirley_visibility_demo](https://nymeria-ai.github.io/li-leadgen-report/img/c1ce0344c6.jpg)
+
+Spend **$319** · CTR 0.51% · Form opens **5** · $/open $64 · Leads **0** · Qualified 0  
+*Deliver every project at the new pace of business.*
+
+---
+**20. 🟢 leadgen_pmo_risk_expert_static** · Static · GB+US
+
+![leadgen_pmo_risk_expert_static](https://nymeria-ai.github.io/li-leadgen-report/img/fef58a1702.jpg)
+
+Spend **$299** · CTR 0.43% · Form opens **6** · $/open $50 · Leads **0** · Qualified 0  
+*See project risk weeks earlier.*
+
+---
+**21. 🟢 leadgen_pmo_chasing_expert_static** · Static · GB+US
+
+![leadgen_pmo_chasing_expert_static](https://nymeria-ai.github.io/li-leadgen-report/img/b5c3f1eb7e.jpg)
+
+Spend **$252** · CTR 0.52% · Form opens **5** · $/open $50 · Leads **0** · Qualified 0  
+*Let AI chase the status updates.*
+
+---
+**22. 🟢 leadgen_pmo_risk_demo_static** · Static · GB+US
+
+![leadgen_pmo_risk_demo_static](https://nymeria-ai.github.io/li-leadgen-report/img/ac5e56174f.jpg)
+
+Spend **$200** · CTR 0.25% · Form opens **2** · $/open $100 · Leads **0** · Qualified 0  
+*See project risk weeks earlier.*
+
+---
 
 ### IT · 24 creatives · $41,491 spend · 697 opens · 3 leads
 
-| | Creative | Spend | CTR | Form opens | $/open | Leads | Qualified |
-|---|---|---|---|---|---|---|---|
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/a6ffefb172.jpg) | 🟢 **leadgen_it_I2_intake_queue_static** · Static · GB+US · *Every IT request in one queue.* | $6,028 | 0.52% | 59 | $102 | 3 | 4 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/a99c7a1ce3.jpg) | 🟢 **leadgen_it_I1_tool_sprawl_static** · Static · GB+US · *One workspace. Your rules.* | $3,893 | 0.56% | 69 | $56 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/b4ed8f86ee.jpg) | 🟢 **leadgen_it_quote_matt_working_for_you_expert** · Static · GB+US · *One workspace. Your rules.* | $2,828 | 0.58% | 77 | $37 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/b66c099b19.jpg) | 🟢 **leadgen_it_helpdesk_demo_static** · Static · GB+US · *One workspace. Your rules.* | $2,816 | 0.72% | 38 | $74 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/67999d7356.jpg) | 🟢 **leadgen_it_I5_backlog_static** · Static · GB+US · *Your security. Their speed.* | $2,293 | 0.55% | 32 | $72 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/dc9bfb9f57.jpg) | 🟢 **leadgen_it_headcount_demo_static** · Static · GB+US · *One workspace. Your rules.* | $2,198 | 0.67% | 42 | $52 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/9eceef2461.jpg) | 🟢 **leadgen_it_I4_who_sees_what_static** · Static · GB+US · *You decide who sees what.* | $2,133 | 0.63% | 33 | $65 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/5e2b1ea393.jpg) | 🟢 **leadgen_it_quote_matt_working_for_you_demo** · Static · GB+US · *One workspace. Your rules.* | $2,061 | 0.66% | 33 | $62 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/73c189263d.jpg) | 🟢 **leadgen_it_I1_tool_sprawl_gif** · GIF · GB+US · *One workspace. Your rules.* | $1,803 | 0.56% | 32 | $56 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/6cacfda0a7.jpg) | 🟢 **leadgen_it_I6_passes_review_static** · Static · GB+US · *A work tool IT can say yes to.* | $1,634 | 0.52% | 25 | $65 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/be823a9a2d.jpg) | 🟢 **leadgen_it_I2_intake_queue_gif** · GIF · GB+US · *Every IT request in one queue.* | $1,555 | 0.58% | 35 | $44 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/fa72c7245a.jpg) | 🟢 **leadgen_it_quote_william_automized_demo** · Static · GB+US · *One workspace. Your rules.* | $1,454 | 0.56% | 37 | $39 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/30b1ca7feb.jpg) | 🟢 **leadgen_it_I3_ai_guardrails_gif** · GIF · GB+US · *Say yes to AI. Keep the controls.* | $1,399 | 0.62% | 18 | $78 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/0b209d153d.jpg) | 🟢 **leadgen_it_I4_who_sees_what_gif** · GIF · GB+US · *You decide who sees what.* | $1,087 | 0.52% | 16 | $68 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/d709b6f036.jpg) | 🟢 **leadgen_it_quote_william_ai_agent_routes_expert** · Static · GB+US · *One workspace. Your rules.* | $1,034 | 0.71% | 22 | $47 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/b1b179037b.jpg) | 🟢 **leadgen_it_I3_ai_guardrails_static** · Static · GB+US · *Say yes to AI. Keep the controls.* | $1,002 | 0.40% | 8 | $125 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/5a9a909762.jpg) | 🟢 **leadgen_it_quote_william_ai_agent_routes_demo** · Static · GB+US · *One workspace. Your rules.* | $910 | 0.56% | 25 | $36 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/a3be77962f.jpg) | 🟢 **leadgen_it_quote_william_automized_expert** · Static · GB+US · *One workspace. Your rules.* | $884 | 0.62% | 19 | $47 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/ea4ccb8bde.jpg) | 🟢 **leadgen_it_quote_william_workflows_on_monday_expert** · Static · GB+US · *One workspace. Your rules.* | $884 | 0.57% | 16 | $55 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/c464f81884.jpg) | 🟢 **leadgen_it_headcount_expert_static** · Static · GB+US · *One workspace. Your rules.* | $833 | 0.48% | 17 | $49 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/82799d84bf.jpg) | 🟢 **leadgen_it_quote_william_workflows_on_monday_demo** · Static · GB+US · *One workspace. Your rules.* | $796 | 0.55% | 16 | $50 | 0 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/8092a2e962.jpg) | 🟢 **leadgen_it_helpdesk_expert_static** · Static · GB+US · *One workspace. Your rules.* | $710 | 0.49% | 6 | $118 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/1a6caa675f.jpg) | 🟢 **leadgen_it_quote_matt_working_for_you_dark_expert** · Static · GB+US · *One workspace. Your rules.* | $641 | 0.52% | 12 | $53 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/672acb9816.jpg) | 🟢 **leadgen_it_quote_matt_working_for_you_dark_demo** · Static · GB+US · *One workspace. Your rules.* | $615 | 0.53% | 10 | $61 | 0 | 0 |
+**1. 🟢 leadgen_it_I2_intake_queue_static** · Static · GB+US
+
+![leadgen_it_I2_intake_queue_static](https://nymeria-ai.github.io/li-leadgen-report/img/a6ffefb172.jpg)
+
+Spend **$6,028** · CTR 0.52% · Form opens **59** · $/open $102 · Leads **3** · Qualified 4  
+*Every IT request in one queue.*
+
+---
+**2. 🟢 leadgen_it_I1_tool_sprawl_static** · Static · GB+US
+
+![leadgen_it_I1_tool_sprawl_static](https://nymeria-ai.github.io/li-leadgen-report/img/a99c7a1ce3.jpg)
+
+Spend **$3,893** · CTR 0.56% · Form opens **69** · $/open $56 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**3. 🟢 leadgen_it_quote_matt_working_for_you_expert** · Static · GB+US
+
+![leadgen_it_quote_matt_working_for_you_expert](https://nymeria-ai.github.io/li-leadgen-report/img/b4ed8f86ee.jpg)
+
+Spend **$2,828** · CTR 0.58% · Form opens **77** · $/open $37 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**4. 🟢 leadgen_it_helpdesk_demo_static** · Static · GB+US
+
+![leadgen_it_helpdesk_demo_static](https://nymeria-ai.github.io/li-leadgen-report/img/b66c099b19.jpg)
+
+Spend **$2,816** · CTR 0.72% · Form opens **38** · $/open $74 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**5. 🟢 leadgen_it_I5_backlog_static** · Static · GB+US
+
+![leadgen_it_I5_backlog_static](https://nymeria-ai.github.io/li-leadgen-report/img/67999d7356.jpg)
+
+Spend **$2,293** · CTR 0.55% · Form opens **32** · $/open $72 · Leads **0** · Qualified 1  
+*Your security. Their speed.*
+
+---
+**6. 🟢 leadgen_it_headcount_demo_static** · Static · GB+US
+
+![leadgen_it_headcount_demo_static](https://nymeria-ai.github.io/li-leadgen-report/img/dc9bfb9f57.jpg)
+
+Spend **$2,198** · CTR 0.67% · Form opens **42** · $/open $52 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**7. 🟢 leadgen_it_I4_who_sees_what_static** · Static · GB+US
+
+![leadgen_it_I4_who_sees_what_static](https://nymeria-ai.github.io/li-leadgen-report/img/9eceef2461.jpg)
+
+Spend **$2,133** · CTR 0.63% · Form opens **33** · $/open $65 · Leads **0** · Qualified 0  
+*You decide who sees what.*
+
+---
+**8. 🟢 leadgen_it_quote_matt_working_for_you_demo** · Static · GB+US
+
+![leadgen_it_quote_matt_working_for_you_demo](https://nymeria-ai.github.io/li-leadgen-report/img/5e2b1ea393.jpg)
+
+Spend **$2,061** · CTR 0.66% · Form opens **33** · $/open $62 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**9. 🟢 leadgen_it_I1_tool_sprawl_gif** · GIF · GB+US
+
+![leadgen_it_I1_tool_sprawl_gif](https://nymeria-ai.github.io/li-leadgen-report/img/73c189263d.jpg)
+
+Spend **$1,803** · CTR 0.56% · Form opens **32** · $/open $56 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**10. 🟢 leadgen_it_I6_passes_review_static** · Static · GB+US
+
+![leadgen_it_I6_passes_review_static](https://nymeria-ai.github.io/li-leadgen-report/img/6cacfda0a7.jpg)
+
+Spend **$1,634** · CTR 0.52% · Form opens **25** · $/open $65 · Leads **0** · Qualified 0  
+*A work tool IT can say yes to.*
+
+---
+**11. 🟢 leadgen_it_I2_intake_queue_gif** · GIF · GB+US
+
+![leadgen_it_I2_intake_queue_gif](https://nymeria-ai.github.io/li-leadgen-report/img/be823a9a2d.jpg)
+
+Spend **$1,555** · CTR 0.58% · Form opens **35** · $/open $44 · Leads **0** · Qualified 0  
+*Every IT request in one queue.*
+
+---
+**12. 🟢 leadgen_it_quote_william_automized_demo** · Static · GB+US
+
+![leadgen_it_quote_william_automized_demo](https://nymeria-ai.github.io/li-leadgen-report/img/fa72c7245a.jpg)
+
+Spend **$1,454** · CTR 0.56% · Form opens **37** · $/open $39 · Leads **0** · Qualified 1  
+*One workspace. Your rules.*
+
+---
+**13. 🟢 leadgen_it_I3_ai_guardrails_gif** · GIF · GB+US
+
+![leadgen_it_I3_ai_guardrails_gif](https://nymeria-ai.github.io/li-leadgen-report/img/30b1ca7feb.jpg)
+
+Spend **$1,399** · CTR 0.62% · Form opens **18** · $/open $78 · Leads **0** · Qualified 0  
+*Say yes to AI. Keep the controls.*
+
+---
+**14. 🟢 leadgen_it_I4_who_sees_what_gif** · GIF · GB+US
+
+![leadgen_it_I4_who_sees_what_gif](https://nymeria-ai.github.io/li-leadgen-report/img/0b209d153d.jpg)
+
+Spend **$1,087** · CTR 0.52% · Form opens **16** · $/open $68 · Leads **0** · Qualified 0  
+*You decide who sees what.*
+
+---
+**15. 🟢 leadgen_it_quote_william_ai_agent_routes_expert** · Static · GB+US
+
+![leadgen_it_quote_william_ai_agent_routes_expert](https://nymeria-ai.github.io/li-leadgen-report/img/d709b6f036.jpg)
+
+Spend **$1,034** · CTR 0.71% · Form opens **22** · $/open $47 · Leads **0** · Qualified 1  
+*One workspace. Your rules.*
+
+---
+**16. 🟢 leadgen_it_I3_ai_guardrails_static** · Static · GB+US
+
+![leadgen_it_I3_ai_guardrails_static](https://nymeria-ai.github.io/li-leadgen-report/img/b1b179037b.jpg)
+
+Spend **$1,002** · CTR 0.40% · Form opens **8** · $/open $125 · Leads **0** · Qualified 0  
+*Say yes to AI. Keep the controls.*
+
+---
+**17. 🟢 leadgen_it_quote_william_ai_agent_routes_demo** · Static · GB+US
+
+![leadgen_it_quote_william_ai_agent_routes_demo](https://nymeria-ai.github.io/li-leadgen-report/img/5a9a909762.jpg)
+
+Spend **$910** · CTR 0.56% · Form opens **25** · $/open $36 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**18. 🟢 leadgen_it_quote_william_automized_expert** · Static · GB+US
+
+![leadgen_it_quote_william_automized_expert](https://nymeria-ai.github.io/li-leadgen-report/img/a3be77962f.jpg)
+
+Spend **$884** · CTR 0.62% · Form opens **19** · $/open $47 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**19. 🟢 leadgen_it_quote_william_workflows_on_monday_expert** · Static · GB+US
+
+![leadgen_it_quote_william_workflows_on_monday_expert](https://nymeria-ai.github.io/li-leadgen-report/img/ea4ccb8bde.jpg)
+
+Spend **$884** · CTR 0.57% · Form opens **16** · $/open $55 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**20. 🟢 leadgen_it_headcount_expert_static** · Static · GB+US
+
+![leadgen_it_headcount_expert_static](https://nymeria-ai.github.io/li-leadgen-report/img/c464f81884.jpg)
+
+Spend **$833** · CTR 0.48% · Form opens **17** · $/open $49 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**21. 🟢 leadgen_it_quote_william_workflows_on_monday_demo** · Static · GB+US
+
+![leadgen_it_quote_william_workflows_on_monday_demo](https://nymeria-ai.github.io/li-leadgen-report/img/82799d84bf.jpg)
+
+Spend **$796** · CTR 0.55% · Form opens **16** · $/open $50 · Leads **0** · Qualified 2  
+*One workspace. Your rules.*
+
+---
+**22. 🟢 leadgen_it_helpdesk_expert_static** · Static · GB+US
+
+![leadgen_it_helpdesk_expert_static](https://nymeria-ai.github.io/li-leadgen-report/img/8092a2e962.jpg)
+
+Spend **$710** · CTR 0.49% · Form opens **6** · $/open $118 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**23. 🟢 leadgen_it_quote_matt_working_for_you_dark_expert** · Static · GB+US
+
+![leadgen_it_quote_matt_working_for_you_dark_expert](https://nymeria-ai.github.io/li-leadgen-report/img/1a6caa675f.jpg)
+
+Spend **$641** · CTR 0.52% · Form opens **12** · $/open $53 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
+**24. 🟢 leadgen_it_quote_matt_working_for_you_dark_demo** · Static · GB+US
+
+![leadgen_it_quote_matt_working_for_you_dark_demo](https://nymeria-ai.github.io/li-leadgen-report/img/672acb9816.jpg)
+
+Spend **$615** · CTR 0.53% · Form opens **10** · $/open $61 · Leads **0** · Qualified 0  
+*One workspace. Your rules.*
+
+---
 
 ### Marketing · 23 creatives · $29,587 spend · 512 opens · 2 leads
 
-| | Creative | Spend | CTR | Form opens | $/open | Leads | Qualified |
-|---|---|---|---|---|---|---|---|
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/1a558dc2d1.jpg) | 🟢 **leadgen_aimarketing_O3_delegate_busywork_static** · Static · GB+US · *Delegate the busywork* | $3,624 | 0.55% | 64 | $57 | 0 | 4 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/08c7bc7193.jpg) | 🟢 **leadgen_aimarketing_M3_workspace_static** · Static · GB+US · *From scattered tools to one connected workspace.* | $3,047 | 0.57% | 51 | $60 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/4b3937ede4.jpg) | 🟢 **leadgen_aimarketing_O3_delegate_busywork_gif** · GIF · GB+US · *Delegate the busywork* | $2,569 | 0.54% | 40 | $64 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/bded93364a.jpg) | 🟢 **leadgen_aimarketing_O1_more_campaigns_static** · Static · GB+US · *More campaigns. Same team.* | $2,478 | 0.58% | 46 | $54 | 1 | 4 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/6d40b6eee9.jpg) | 🟢 **leadgen_aimarketing_O2_fast_on_brand_static** · Static · GB+US · *Fast and on-brand* | $2,005 | 0.59% | 33 | $61 | 0 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/8c760ff15a.jpg) | 🟢 **leadgen_aimarketing_D3_cross_it_off_static** · Static · GB+US · *Hand off the busywork. Keep the final say.* | $1,968 | 0.58% | 39 | $50 | 0 | 4 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/3538b271b6.jpg) | 🟢 **leadgen_aimarketing_M1_budget_static** · Static · GB+US · *Put your budget behind what’s working.* | $1,464 | 0.37% | 17 | $86 | 1 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/d63c455c14.jpg) | 🟢 **leadgen_aimarketing_M2_strategy_gif** · GIF · GB+US · *You set the strategy. AI does the busywork.* | $1,434 | 0.49% | 22 | $65 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/530a748638.jpg) | 🟢 **leadgen_aimarketing_quote_melinda_dont_bother_demo** · Static · GB+US · *From scattered tools to one connected workspace.* | $1,409 | 0.65% | 35 | $40 | 0 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/f87e4d379e.jpg) | 🟢 **leadgen_aimarketing_M2_strategy_static** · Static · GB+US · *You set the strategy. AI does the busywork.* | $1,246 | 0.54% | 18 | $69 | 0 | 1 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/02fff75fa1.jpg) | 🟢 **leadgen_aimarketing_brief_expert_static** · Static · GB+US · *From brief to campaign plan, faster.* | $1,216 | 0.36% | 16 | $76 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/8a4e0b6df9.jpg) | 🟢 **leadgen_aimarketing_M3_workspace_gif** · GIF · GB+US · *From scattered tools to one connected workspace.* | $1,143 | 0.47% | 14 | $82 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/542aeb6cc9.jpg) | 🟢 **leadgen_aimarketing_M1_budget_gif** · GIF · GB+US · *Put your budget behind what’s working.* | $1,020 | 0.35% | 11 | $93 | 0 | 3 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/61bb4813e4.jpg) | 🟢 **leadgen_aimarketing_quote_shirley_calendar_expert** · Static · GB+US · *From scattered tools to one connected workspace.* | $771 | 0.53% | 15 | $51 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/63c8581d85.jpg) | 🟢 **leadgen_aimarketing_execution_demo_static** · Static · GB+US · *Ship more campaigns with AI agents.* | $696 | 0.38% | 13 | $54 | 0 | 2 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/0ff9778e5c.jpg) | 🟢 **leadgen_aimarketing_quote_shirley_stakeholders_expert** · Static · GB+US · *From scattered tools to one connected workspace.* | $524 | 0.65% | 15 | $35 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/e47a728ccb.jpg) | 🟢 **leadgen_aimarketing_brief_demo_static** · Static · GB+US · *From brief to campaign plan, faster.* | $475 | 0.36% | 7 | $68 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/a841a41a47.jpg) | 🟢 **leadgen_aimarketing_execution_expert_static** · Static · GB+US · *Ship more campaigns with AI agents.* | $460 | 0.57% | 13 | $35 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/00bc566af1.jpg) | 🟢 **leadgen_aimarketing_quote_melinda_dont_bother_expert** · Static · GB+US · *From scattered tools to one connected workspace.* | $441 | 0.48% | 11 | $40 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/eae4695a54.jpg) | 🟢 **leadgen_aimarketing_quote_melinda_know_where_expert** · Static · GB+US · *From scattered tools to one connected workspace.* | $441 | 0.52% | 10 | $44 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/8af19ab01d.jpg) | 🟢 **leadgen_aimarketing_quote_shirley_stakeholders_demo** · Static · GB+US · *From scattered tools to one connected workspace.* | $409 | 0.54% | 9 | $45 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/7804046f68.jpg) | 🟢 **leadgen_aimarketing_quote_shirley_calendar_demo** · Static · GB+US · *From scattered tools to one connected workspace.* | $406 | 0.34% | 6 | $68 | 0 | 0 |
-| ![thumb](https://nymeria-ai.github.io/li-leadgen-report/img/2047533c7e.jpg) | 🟢 **leadgen_aimarketing_quote_melinda_know_where_demo** · Static · GB+US · *From scattered tools to one connected workspace.* | $341 | 0.37% | 7 | $49 | 0 | 0 |
+**1. 🟢 leadgen_aimarketing_O3_delegate_busywork_static** · Static · GB+US
+
+![leadgen_aimarketing_O3_delegate_busywork_static](https://nymeria-ai.github.io/li-leadgen-report/img/1a558dc2d1.jpg)
+
+Spend **$3,624** · CTR 0.55% · Form opens **64** · $/open $57 · Leads **0** · Qualified 4  
+*Delegate the busywork*
+
+---
+**2. 🟢 leadgen_aimarketing_M3_workspace_static** · Static · GB+US
+
+![leadgen_aimarketing_M3_workspace_static](https://nymeria-ai.github.io/li-leadgen-report/img/08c7bc7193.jpg)
+
+Spend **$3,047** · CTR 0.57% · Form opens **51** · $/open $60 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**3. 🟢 leadgen_aimarketing_O3_delegate_busywork_gif** · GIF · GB+US
+
+![leadgen_aimarketing_O3_delegate_busywork_gif](https://nymeria-ai.github.io/li-leadgen-report/img/4b3937ede4.jpg)
+
+Spend **$2,569** · CTR 0.54% · Form opens **40** · $/open $64 · Leads **0** · Qualified 1  
+*Delegate the busywork*
+
+---
+**4. 🟢 leadgen_aimarketing_O1_more_campaigns_static** · Static · GB+US
+
+![leadgen_aimarketing_O1_more_campaigns_static](https://nymeria-ai.github.io/li-leadgen-report/img/bded93364a.jpg)
+
+Spend **$2,478** · CTR 0.58% · Form opens **46** · $/open $54 · Leads **1** · Qualified 4  
+*More campaigns. Same team.*
+
+---
+**5. 🟢 leadgen_aimarketing_O2_fast_on_brand_static** · Static · GB+US
+
+![leadgen_aimarketing_O2_fast_on_brand_static](https://nymeria-ai.github.io/li-leadgen-report/img/6d40b6eee9.jpg)
+
+Spend **$2,005** · CTR 0.59% · Form opens **33** · $/open $61 · Leads **0** · Qualified 2  
+*Fast and on-brand*
+
+---
+**6. 🟢 leadgen_aimarketing_D3_cross_it_off_static** · Static · GB+US
+
+![leadgen_aimarketing_D3_cross_it_off_static](https://nymeria-ai.github.io/li-leadgen-report/img/8c760ff15a.jpg)
+
+Spend **$1,968** · CTR 0.58% · Form opens **39** · $/open $50 · Leads **0** · Qualified 4  
+*Hand off the busywork. Keep the final say.*
+
+---
+**7. 🟢 leadgen_aimarketing_M1_budget_static** · Static · GB+US
+
+![leadgen_aimarketing_M1_budget_static](https://nymeria-ai.github.io/li-leadgen-report/img/3538b271b6.jpg)
+
+Spend **$1,464** · CTR 0.37% · Form opens **17** · $/open $86 · Leads **1** · Qualified 1  
+*Put your budget behind what’s working.*
+
+---
+**8. 🟢 leadgen_aimarketing_M2_strategy_gif** · GIF · GB+US
+
+![leadgen_aimarketing_M2_strategy_gif](https://nymeria-ai.github.io/li-leadgen-report/img/d63c455c14.jpg)
+
+Spend **$1,434** · CTR 0.49% · Form opens **22** · $/open $65 · Leads **0** · Qualified 0  
+*You set the strategy. AI does the busywork.*
+
+---
+**9. 🟢 leadgen_aimarketing_quote_melinda_dont_bother_demo** · Static · GB+US
+
+![leadgen_aimarketing_quote_melinda_dont_bother_demo](https://nymeria-ai.github.io/li-leadgen-report/img/530a748638.jpg)
+
+Spend **$1,409** · CTR 0.65% · Form opens **35** · $/open $40 · Leads **0** · Qualified 2  
+*From scattered tools to one connected workspace.*
+
+---
+**10. 🟢 leadgen_aimarketing_M2_strategy_static** · Static · GB+US
+
+![leadgen_aimarketing_M2_strategy_static](https://nymeria-ai.github.io/li-leadgen-report/img/f87e4d379e.jpg)
+
+Spend **$1,246** · CTR 0.54% · Form opens **18** · $/open $69 · Leads **0** · Qualified 1  
+*You set the strategy. AI does the busywork.*
+
+---
+**11. 🟢 leadgen_aimarketing_brief_expert_static** · Static · GB+US
+
+![leadgen_aimarketing_brief_expert_static](https://nymeria-ai.github.io/li-leadgen-report/img/02fff75fa1.jpg)
+
+Spend **$1,216** · CTR 0.36% · Form opens **16** · $/open $76 · Leads **0** · Qualified 0  
+*From brief to campaign plan, faster.*
+
+---
+**12. 🟢 leadgen_aimarketing_M3_workspace_gif** · GIF · GB+US
+
+![leadgen_aimarketing_M3_workspace_gif](https://nymeria-ai.github.io/li-leadgen-report/img/8a4e0b6df9.jpg)
+
+Spend **$1,143** · CTR 0.47% · Form opens **14** · $/open $82 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**13. 🟢 leadgen_aimarketing_M1_budget_gif** · GIF · GB+US
+
+![leadgen_aimarketing_M1_budget_gif](https://nymeria-ai.github.io/li-leadgen-report/img/542aeb6cc9.jpg)
+
+Spend **$1,020** · CTR 0.35% · Form opens **11** · $/open $93 · Leads **0** · Qualified 3  
+*Put your budget behind what’s working.*
+
+---
+**14. 🟢 leadgen_aimarketing_quote_shirley_calendar_expert** · Static · GB+US
+
+![leadgen_aimarketing_quote_shirley_calendar_expert](https://nymeria-ai.github.io/li-leadgen-report/img/61bb4813e4.jpg)
+
+Spend **$771** · CTR 0.53% · Form opens **15** · $/open $51 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**15. 🟢 leadgen_aimarketing_execution_demo_static** · Static · GB+US
+
+![leadgen_aimarketing_execution_demo_static](https://nymeria-ai.github.io/li-leadgen-report/img/63c8581d85.jpg)
+
+Spend **$696** · CTR 0.38% · Form opens **13** · $/open $54 · Leads **0** · Qualified 2  
+*Ship more campaigns with AI agents.*
+
+---
+**16. 🟢 leadgen_aimarketing_quote_shirley_stakeholders_expert** · Static · GB+US
+
+![leadgen_aimarketing_quote_shirley_stakeholders_expert](https://nymeria-ai.github.io/li-leadgen-report/img/0ff9778e5c.jpg)
+
+Spend **$524** · CTR 0.65% · Form opens **15** · $/open $35 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**17. 🟢 leadgen_aimarketing_brief_demo_static** · Static · GB+US
+
+![leadgen_aimarketing_brief_demo_static](https://nymeria-ai.github.io/li-leadgen-report/img/e47a728ccb.jpg)
+
+Spend **$475** · CTR 0.36% · Form opens **7** · $/open $68 · Leads **0** · Qualified 0  
+*From brief to campaign plan, faster.*
+
+---
+**18. 🟢 leadgen_aimarketing_execution_expert_static** · Static · GB+US
+
+![leadgen_aimarketing_execution_expert_static](https://nymeria-ai.github.io/li-leadgen-report/img/a841a41a47.jpg)
+
+Spend **$460** · CTR 0.57% · Form opens **13** · $/open $35 · Leads **0** · Qualified 0  
+*Ship more campaigns with AI agents.*
+
+---
+**19. 🟢 leadgen_aimarketing_quote_melinda_dont_bother_expert** · Static · GB+US
+
+![leadgen_aimarketing_quote_melinda_dont_bother_expert](https://nymeria-ai.github.io/li-leadgen-report/img/00bc566af1.jpg)
+
+Spend **$441** · CTR 0.48% · Form opens **11** · $/open $40 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**20. 🟢 leadgen_aimarketing_quote_melinda_know_where_expert** · Static · GB+US
+
+![leadgen_aimarketing_quote_melinda_know_where_expert](https://nymeria-ai.github.io/li-leadgen-report/img/eae4695a54.jpg)
+
+Spend **$441** · CTR 0.52% · Form opens **10** · $/open $44 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**21. 🟢 leadgen_aimarketing_quote_shirley_stakeholders_demo** · Static · GB+US
+
+![leadgen_aimarketing_quote_shirley_stakeholders_demo](https://nymeria-ai.github.io/li-leadgen-report/img/8af19ab01d.jpg)
+
+Spend **$409** · CTR 0.54% · Form opens **9** · $/open $45 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**22. 🟢 leadgen_aimarketing_quote_shirley_calendar_demo** · Static · GB+US
+
+![leadgen_aimarketing_quote_shirley_calendar_demo](https://nymeria-ai.github.io/li-leadgen-report/img/7804046f68.jpg)
+
+Spend **$406** · CTR 0.34% · Form opens **6** · $/open $68 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
+**23. 🟢 leadgen_aimarketing_quote_melinda_know_where_demo** · Static · GB+US
+
+![leadgen_aimarketing_quote_melinda_know_where_demo](https://nymeria-ai.github.io/li-leadgen-report/img/2047533c7e.jpg)
+
+Spend **$341** · CTR 0.37% · Form opens **7** · $/open $49 · Leads **0** · Qualified 0  
+*From scattered tools to one connected workspace.*
+
+---
 
 ## Notes
 - In-platform LinkedIn data only (push channel). No BI numbers mixed in.
